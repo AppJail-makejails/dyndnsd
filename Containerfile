@@ -26,7 +26,7 @@ RUN set -xe; \
 
 RUN umask 0022; \
     \
-    gem install dyndnsd; \
+    gem install dyndnsd -v 3.12.0; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         rm -rf /.cache; \
